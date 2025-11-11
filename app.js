@@ -1,5 +1,5 @@
 // Globals
-let service_app_token = 'M2JmMGNlYjAtZTdhYS00NThlLWE4MjQtMDE1ZGE5M2IyMTdjZDAzODdmOTQtMWI3_P0A1_4a48891b-b18b-4faa-a1c6-897ddbcb2183'    // Update this value with your token
+let service_app_token = 'Y2lzY29zcGFyazovL3VzL0FQUExJQ0FUSU9OL0NkOGU2ZWE5NWFmMGZkOTMyZWUwZmZkODk5NDIwMDZjMmRmMDU4NWQxNDhlYzkyZTc2ZDg0YjliYWU3OTQwMjcw'    // Update this value with your token
 
 const guestToken = document.querySelector('#guest-token');
 const jweToken = document.querySelector('#jwt-token-for-dest');
@@ -36,7 +36,7 @@ async function getJweToken() {
     myHeaders.append("Authorization", `Bearer ${service_app_token}`);
   
     const payload =  JSON.stringify({
-      "calledNumber": "1234", // Update destination queue number here
+      "calledNumber": "6019", // Update destination queue number here
       "guestName": "Harvey"
     });
   
